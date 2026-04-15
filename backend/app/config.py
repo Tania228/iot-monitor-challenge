@@ -1,4 +1,5 @@
 from pydantic_settings import BaseSettings
+from pydantic_settings import SettingsConfigDict
 
 
 class Settings(BaseSettings):
@@ -13,8 +14,7 @@ class Settings(BaseSettings):
     telegram_chat_id: str = "123456"
     telegram_api_url: str = "http://mock-telegram:8001"
 
-    class Config:
-        env_file = ".env"
+    model_config = SettingsConfigDict(env_file=".env")
 
 
 settings = Settings()
