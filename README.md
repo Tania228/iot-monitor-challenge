@@ -1,4 +1,4 @@
-# IoT Monitor — Тестовое задание
+# IoT Monitor
 
 ## Легенда
 
